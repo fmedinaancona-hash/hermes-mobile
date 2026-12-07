@@ -1,0 +1,13 @@
+{
+"client_id": "https://raw.githubusercontent.com/fmedinaancona-hash/hermes-mobile/main/client-metadata.json",
+"client_name": "Howedoing Muse",
+"client_uri": "https://howedoing.ca",
+"application_type": "native",
+"grant_types": ["authorization_code", "refresh_token"],
+"response_types": ["code"],
+"token_endpoint_auth_method": "none",
+"redirect_uris": [
+"http://127.0.0.1:27890/callback",
+"http://localhost:27890/callback"
+]
+}
