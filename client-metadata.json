@@ -8,6 +8,7 @@
 "token_endpoint_auth_method": "none",
 "redirect_uris": [
 "http://127.0.0.1:27890/callback",
-"http://localhost:27890/callback"
+"http://localhost:27890/callback",
+"https://agent.meta.ai/api/hatch/oauth/callback"
 ]
 }
